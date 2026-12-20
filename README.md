@@ -1,21 +1,21 @@
-# Optimisation de portefeuilles financiers par clustering
+# Optimisation des portefeuilles financiers à l'aide des techniques de clustering
 
-Application et code du projet : comparaison de trois portefeuilles (1/N, Markowitz, K-means)
-sur 49 portefeuilles sectoriels américains, avec backtest mensuel sans donnée future.
+Projet réalisé par AZHAR Salma, DGHOGHI Aya et TAJ Mariem, encadré par Pr. LAMRANI Youssef
+(EMI, Université Mohammed V de Rabat, filière Génie MIS, 2026-2027).
 
-## Contenu
-- `app.py` : application Streamlit (groupes, portefeuilles, performance)
-- `moteur.py` : fonctions du projet (données, K-means, Markowitz, backtest, indicateurs)
-- `precalcul.py` : calcule le backtest de test et l'enregistre dans `resultats/`
-- `data/` : `49_Industry_Portfolios_Daily.csv` (Kenneth French) et `DTB3.csv` (FRED)
-- `resultats/` : rendements et turnovers du backtest (créés par `precalcul.py`)
+Comparaison de trois méthodes de construction de portefeuille (1/N, Markowitz et K-means)
+sur 49 portefeuilles sectoriels américains.
 
-## Lancer en local
-    pip install -r requirements.txt
-    python precalcul.py          # une seule fois (environ une minute)
-    streamlit run app.py
+## Application
+https://projet-clustering-portefeuilles-vw5qqoeixau2kemjmqsavj.streamlit.app/
 
-## Déploiement (Streamlit Community Cloud)
-1. Mettre tout le dossier dans un dépôt GitHub public.
-2. Sur share.streamlit.io, se connecter avec GitHub, cliquer sur « New app ».
-3. Choisir le dépôt, la branche principale et le fichier `app.py`, puis « Deploy ».
+## Contenu du dépôt
+
+| Élément | Emplacement |
+|---|---|
+| Rapport | [livrables/rapport](livrables/rapport) |
+| Présentation | [livrables/presentation](livrables/presentation) |
+| Prototype de déploiement | [livrables/prototype](livrables/prototype) |
+| Code de l'application | `app.py`, `moteur.py`, `precalcul.py`, `requirements.txt` |
+| Données et résultats | `data/`, `resultats/` |
+| Notebook du projet | `projetML(2).ipynb` |
